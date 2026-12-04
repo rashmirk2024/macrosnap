@@ -1,3 +1,7 @@
+
 google-genai
 streamlit
-twilio
+python-telegram-bot
+pandas
+matplotlib
+reportlab
