@@ -1,0 +1,11 @@
+
+.venv-1/
+.venv/
+venv/
+.streamlit/secrets.toml
+.env
+__pycache__/
+*.pyc
+.DS_Store
+macrosnap.db
+
